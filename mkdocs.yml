@@ -1,0 +1,92 @@
+site_name: Alcampo Data2 Looker - Documentación Técnica
+site_description: Documentación oficial del modelo de datos Looker de Alcampo
+site_author: Cívica Sotfware
+
+theme:
+  name: material
+  palette:
+    primary: blue grey
+    accent: grey
+  language: es
+  locale: es
+
+plugins:
+  - search:
+      lang: es
+
+
+markdown_extensions:
+  - toc:
+      permalink: true
+      title: Tabla de Contenidos
+  - pymdownx.emoji:
+      emoji_index: !!python/name:pymdownx.emoji.twemoji
+      emoji_generator: !!python/name:pymdownx.emoji.to_svg
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      use_pygments: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      base_path: ['.']
+  - md_in_html
+  - attr_list
+  - tables
+  - toc:
+      title: Tabla de Contenidos
+      permalink: "#"
+  - admonition
+  - footnotes
+  - abbr
+
+nav:
+  - 🏠 Inicio: index.md
+  
+  - 📂 01. Estructura:
+    - Carpetas del Proyecto: 01-estructura/carpetas.md
+    - Manifest.lkml: 01-estructura/manifest.md
+  
+  - 📊 02. Views:
+    - dim_calendar: 02-views/dim_calendar.md
+    - dim_product: 02-views/dim_product.md
+    - dim_stores: 02-views/dim_stores.md
+    - fact_sales_items: 02-views/fact_sales_items.md
+  
+  - 🔍 03. Explores:
+    - Logic:
+      - calendar.explore: 03-explores/logic/calendar.md
+      - stores.explore: 03-explores/logic/stores.md
+      - sales.explore: 03-explores/logic/sales.md
+      - sales_ly_aux.explore: 03-explores/logic/sales_ly_aux.md
+      - sales_yoy.explore: 03-explores/logic/sales_yoy.md
+      - sales_tickets_yoy.explore: 03-explores/logic/sales_tickets_yoy.md
+    - Consume:
+      - sales_by_store.explore: 03-explores/consume/sales_by_store.md
+      - sales_self_service.explore: 03-explores/consume/sales_self_service.md
+  
+  - 💾 04. PDTs:
+    - ndt_sales_yoy: 04-pdts/ndt_sales_yoy.md
+    - ndt_sales_store_tickets_yoy: 04-pdts/ndt_sales_store_tickets_yoy.md
+    - pdt_sales_by_store: 04-pdts/pdt_sales_by_store.md
+  
+  - 🔄 05. Persistencia:
+    - Datagroups: 05-persistencia/datagroups.md
+  
+  - 🎯 06. Modelos:
+    - alcampo-data2-dev.model: 06-modelos/alcampo-data2-dev.md
+
+copyright: |
+  &copy; 2026 Cívica Sofware - Analytics Team. Todos los derechos reservados.
+
+extra:
+  version: "1.0"
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/alcampo/alcampo-data2-dev
